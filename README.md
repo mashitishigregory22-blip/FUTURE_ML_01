@@ -83,3 +83,13 @@ Tools and Technologies
 Author
 
 Future Interns Machine Learning Internship — Task 1
+
+How to Run
+
+1. Open `Future_Interns_Task_1.ipynb` in Google Colab or Jupyter Notebook.
+2. Download the Superstore Sales Dataset from Kaggle: https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+3. When the notebook requests a file upload, upload the dataset CSV file.
+4. Run the notebook cells in order from top to bottom.
+5. Review the charts, model evaluation results, and forecast outputs.
+
+Note: The dataset is not stored in this repository. You must download it from the Kaggle source and upload it when running the notebook.
