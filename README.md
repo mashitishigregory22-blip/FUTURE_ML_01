@@ -93,3 +93,13 @@ How to Run
 5. Review the charts, model evaluation results, and forecast outputs.
 
 Note: The dataset is not stored in this repository. You must download it from the Kaggle source and upload it when running the notebook.
+
+Business-Facing Forecast Summary
+
+Business scenario: This project represents a hypothetical multi-category retail business using the Superstore transaction dataset. It is a demonstration and is not a forecast commissioned by or validated for a named company.
+
+Using monthly sales history from 2014–2017, the model produced an estimated total sales revenue of **$795,694.31 for 2018**, compared with actual 2017 sales of approximately **$733,215.26**. This represents a projected increase of about **8.52%**. The forecast is historical and illustrative; it is not a current 2026 forecast and should not be interpreted as guaranteed revenue or profit.
+
+A business could use the monthly forecast as one input when planning inventory purchases, staffing, warehouse capacity, and cash-flow expectations. Higher forecast months may justify reviewing stock and staffing plans in advance, while lower forecast months may call for more cautious purchasing. Managers should combine these estimates with product-level demand, supplier lead times, promotions, current prices, and actual profit margins before making decisions.
+
+The model is based on only 48 monthly observations and has prediction error. A business should monitor actual-versus-forecast results and retrain the model as new data becomes available.
